@@ -13,5 +13,5 @@ Rails.application.routes.draw do
   # root "posts#index"
 
    root 'pages#home'
-
-end
+   get 'about', to:'pages#about'
+end 
